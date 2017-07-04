@@ -1,0 +1,10 @@
+- Log in
+- Manually upload an item with attachments.  It should:
+  - Upload as Private
+  - Have derivatives created (may take a few minutes)
+  - Be full-text indexed/searchable (may take a few minutes)
+- Upload an item with attachments via the back-end loader.  It should:
+  - Upload as Public and/or Embargoed depending on the embargo date
+  - Have derivatives created (may take a few minutes)
+  - Be full-text indexed/searchable (may take a few minutes)
+- Delete an item

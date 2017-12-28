@@ -1,5 +1,4 @@
-- Log in
-- Manually upload an item with attachments.  It should:
+- Manually upload an item with attachments, as `openaccess@gwu.edu`.  It should:
   - Upload as Private
   - Have derivatives created (may take a few minutes)
   - Be full-text indexed/searchable (may take a few minutes)
@@ -7,4 +6,5 @@
   - Upload as Public and/or Embargoed depending on the embargo date
   - Have derivatives created (may take a few minutes)
   - Be full-text indexed/searchable (may take a few minutes)
+  - Be editable by users with the `content-admin` role
 - Delete an item

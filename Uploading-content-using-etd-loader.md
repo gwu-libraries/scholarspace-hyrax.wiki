@@ -1,6 +1,31 @@
 (more detail coming soon)
 * Import content with etd-loader
+
+  ```
+  % sudo su - scholarspace
+  % cd /opt/etd-loader
+  % source bin/ENV/activate
+  % python etd_loader.py --only retrieve
+  ```
+
 * Run the rake task to ingest
-  * How to deal with problem ETDs
+
+  ```
+  % sudo su - scholarspace
+  % cd /opt/etd-loader
+  % source bin/ENV/activate
+  % nohup python etd_loader.py --only import &>etdload.out  &
+  ```
+  Monitor `etdload.out` for problems.  If an ETD cannot be loaded successfully, remove its `.zip` file from the `etd_to_be_imported` directory, and re-run `nohup python etd_loader.py --only import &>etdload.out  &` which will continue loading ETDs from where it left off.
+
 * Create MARC file
-* Run the rake task to reindex everything
+```
+   % sudo su - scholarspace
+   % cd /opt/etd-loader
+   % source bin/ENV/activate
+   % python etd_loader.py --only marc
+```
+* Run the rake task to reindex everything.  This job can take a while; running it with `nohup` will allow it to continue running even if you close your shell session.
+
+  ```rvmsudo rake gwss:reindex_all RAILS_ENV=production &```
+

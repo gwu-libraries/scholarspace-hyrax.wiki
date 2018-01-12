@@ -7,6 +7,7 @@
   % source bin/ENV/activate
   % python etd_loader.py --only retrieve
   ```
+If you get an error similar to `paramiko.ssh_exception.SSHException: No hostkey for host <HOST> found`, you should be able to resolve this by successfully sftp-ing to the host once.
 
 * Run the rake task to ingest
 

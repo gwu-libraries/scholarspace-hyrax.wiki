@@ -27,5 +27,8 @@
 ```
 * Run the rake task to reindex everything.  This job can take a while; running it with `nohup` will allow it to continue running even if you close your shell session.
 
-  ```rvmsudo rake gwss:reindex_all RAILS_ENV=production &```
+```
+   % cd /opt/scholarspace/scholarspace-hyrax
+   % rvmsudo rake gwss:reindex_everything RAILS_ENV=production &
+```
 

@@ -1,4 +1,5 @@
-(more detail coming soon)
+* Ensure that the `base_path` directory configured in `config.py` is owned by the `scholarspace` user (including the contents of `base_path`)
+
 * Import content with etd-loader
 
   ```

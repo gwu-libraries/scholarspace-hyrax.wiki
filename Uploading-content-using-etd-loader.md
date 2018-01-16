@@ -34,3 +34,9 @@ If you get an error similar to `paramiko.ssh_exception.SSHException: No hostkey 
    % rvmsudo rake gwss:reindex_everything RAILS_ENV=production &
 ```
 
+## Issues with item uploads
+
+* Some errors are recoverable.  When an item upload results in:
+```EOFError: end of file reached```
+then often, this upload may succeed with another try.  This error often crashes solr and requires solr to be restarted on the Fedora/Solr server.
+

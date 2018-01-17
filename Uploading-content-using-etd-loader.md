@@ -38,5 +38,5 @@ If you get an error similar to `paramiko.ssh_exception.SSHException: No hostkey 
 
 * Some errors are recoverable.  When an item upload results in:
 ```EOFError: end of file reached```
-then _occasionally_, this upload may succeed with another try.  This error almost always crashes solr and requires solr to be restarted on the Fedora/Solr server.
+then _occasionally_, this upload may succeed with another try.  This error almost always crashes solr, requiring solr to be restarted on the Fedora/Solr server.
 

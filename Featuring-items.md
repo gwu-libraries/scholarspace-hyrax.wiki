@@ -1,0 +1,1 @@
+Right now, `content-admin` users cannot feature items.  Only `admin` users can feature items.  Each item's landing page has a feature/unfeature button visible to `admin` users.

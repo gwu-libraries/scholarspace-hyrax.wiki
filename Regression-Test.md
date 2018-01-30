@@ -8,3 +8,12 @@
   - Be full-text indexed/searchable (may take a few minutes)
   - Be editable by users with the `content-admin` role
 - Delete an item
+- View site (1) homepage, (2) search results, and  (3) item page in:
+  - Chrome
+  - Firefox
+  - MS IE11 (with and without Compatibility Mode enabled)
+  - MS Edge
+  - Safari
+  - Mobile - iPhone
+  - Mobile - Android
+  - iPad

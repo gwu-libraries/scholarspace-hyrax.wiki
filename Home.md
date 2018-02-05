@@ -9,5 +9,6 @@ Welcome to the scholarspace-hyrax wiki!
    - [GW ScholarSpace System Test](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/System-Test)
 
 - Back-end / System Administration
-
+   - [How to...](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/How-Tos)
+   - [Troubleshooting](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting)
 

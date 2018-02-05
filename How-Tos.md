@@ -4,6 +4,8 @@ This is currently resulting in a stack trace (similar to https://github.com/rail
 
 ### How to delete all items
 
+Recommend doing this via the UI, but rails console method TBD.
+
 ### How to delete an item via the rails console
 
 ### How to... 

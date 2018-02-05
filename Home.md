@@ -12,4 +12,5 @@ Welcome to the scholarspace-hyrax wiki!
    - [Batch loading via `etd-loader` and the `ingest_etd` task](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Uploading-content-using-etd-loader)
    - [How to...](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/How-Tos)
    - [Troubleshooting](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting)
+   - [Maintenance](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Maintenance)
 

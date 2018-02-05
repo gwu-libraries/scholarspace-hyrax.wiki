@@ -40,3 +40,6 @@ If you get an error similar to `paramiko.ssh_exception.SSHException: No hostkey 
 ```EOFError: end of file reached```
 then _occasionally_, this upload may succeed with another try.  This error almost always crashes solr, requiring solr to be restarted on the Fedora/Solr server.
 
+## How to _update_ items already in ScholarSpace
+
+TBD 

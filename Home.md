@@ -1,6 +1,8 @@
 Welcome to the scholarspace-hyrax wiki!
 
 - App Administration
+   - [Adding content-admin users](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Adding-content-admin-users)
+   - [Featuring ETDs/Works](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Featuring-items)
 
 - Testing
    - [GW ScholarSpace Regression Test](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Regression-Test)

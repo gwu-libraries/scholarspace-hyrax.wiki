@@ -5,7 +5,7 @@
   ```
   % sudo su - scholarspace
   % cd /opt/etd-loader
-  % source bin/ENV/activate
+  % source ENV/bin/activate
   % python etd_loader.py --only retrieve
   ```
 If you get an error similar to `paramiko.ssh_exception.SSHException: No hostkey for host <HOST> found`, you should be able to resolve this by successfully sftp-ing to the host once.

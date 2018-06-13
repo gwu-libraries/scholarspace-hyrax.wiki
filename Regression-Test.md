@@ -2,10 +2,15 @@
   - Upload as Private
   - Have derivatives created (may take a few minutes)
   - Be full-text indexed/searchable (may take a few minutes)
-- Upload an item with attachments via the back-end loader.  It should:
+- Ingest a work with attachments using the `gwss:ingest_work` task.  It should:
   - Upload as Public and/or Embargoed depending on the embargo date
   - Have derivatives created (may take a few minutes)
-  - Be full-text indexed/searchable (may take a few minutes)
+  - Be full-text indexed/searchable (may require reindexing)
+  - Be editable by users with the `content-admin` role
+- Ingest an ETD using the `gwss:ingest_etd` task.  It should:
+  - Upload as Public and/or Embargoed depending on the embargo date
+  - Have derivatives created (may take a few minutes)
+  - Be full-text indexed/searchable (may require reindexing)
   - Be editable by users with the `content-admin` role
 - Delete an item
 - View site (1) homepage, (2) search results, and  (3) item page in:

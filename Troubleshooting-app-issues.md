@@ -1,6 +1,6 @@
 | | |
 | ----- | ---- |
-| Symptom  | Thumbnails aren't available on landing pages for some items (especially recently uploaded items) landing pages  |
+| Symptom  | Thumbnails aren't available on landing pages for some items (especially recently uploaded items) |
 | Probable root cause  | Reindexing hasn't been run since those items were ingested |
 | Recommended solution  | Run reindexing |
 

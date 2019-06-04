@@ -14,3 +14,6 @@ Welcome to the scholarspace-hyrax wiki!
    - [Troubleshooting](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting)
    - [Maintenance](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Maintenance)
 
+- User Administration
+   - [Resetting a password](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Resetting-a-Password)
+   - [Managing user roles (content admin, etc.)](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Managing-User-Roles)

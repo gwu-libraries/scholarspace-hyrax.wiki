@@ -1,7 +1,6 @@
 Welcome to the scholarspace-hyrax wiki!
 
 - App Administration
-   - [Adding content-admin users](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Adding-content-admin-users)
    - [Featuring ETDs/Works](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Featuring-items)
 
 - Testing
@@ -16,4 +15,4 @@ Welcome to the scholarspace-hyrax wiki!
 
 - User Administration
    - [Resetting a password](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Resetting-a-Password)
-   - [Managing user roles (content admin, etc.)](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Managing-User-Roles)
+   - [Adding content-admin users](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Adding-content-admin-users)

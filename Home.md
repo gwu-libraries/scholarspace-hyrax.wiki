@@ -10,7 +10,10 @@ Welcome to the scholarspace-hyrax wiki!
 - Back-end / System Administration
    - [Batch loading via `etd-loader` and the `ingest_etd` task](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Uploading-content-using-etd-loader)
    - [How to...](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/How-Tos)
-   - [Troubleshooting](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting)
+   - Troubleshooting
+       - [Troubleshooting system issues](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting---System-issues)
+       - [Troubleshooting issues when ingesting items via etd_loader ingest_etd](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting---issues-when-ingesting-items-via-etd_loader---ingest_etd)
+       - [Troubleshooting app issues](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting-app-issues)
    - [Maintenance](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Maintenance)
 
 - User Administration

@@ -15,8 +15,11 @@ INFO:__main__:Importing 686809. ETD file is /tmp/tmpuaehg2gy/Stiegler_gwu_0075A_
 INFO:__main__:Command is: rake RAILS_ENV=production gwss:ingest_etd -- --manifest=/tmp/tmpuaehg2gy/metadata.json --primaryfile=/tmp/tmpuaehg2gy/Stiegler_gwu_0075A_14848.pdf --depositor=openaccess@gwu.edu
 ```
 and the rest of the stack trace follows.  You would then:
+
 `cd \opt\scholarspace\scholarspace-hyrax`
+
 `rake RAILS_ENV=production gwss:ingest_etd -- --manifest=/tmp/tmpuaehg2gy/metadata.json --primaryfile=/tmp/tmpuaehg2gy/Stiegler_gwu_0075A_14848.pdf --depositor=openaccess@gwu.edu`
+
 and you'll often get a more informative stack trace.
 
 ## Specific Scenarios:

@@ -1,5 +1,7 @@
 ## General tip:
-- If the stack trace from `etd_loader` doesn't provide as much information as you'd like, you can try scraping the `rake` command from the console - look for `Command is:`.  As an example:
+- If the stack trace from `etd_loader` doesn't provide as much information as you'd like, you can try scraping the `rake` command from the console - look for `Command is:`.
+
+As an example:
 ```
 INFO:__main__:Importing etdadmin_upload_686240.zip
 INFO:__main__:Unzipping /data/etd-loader/etd_to_be_imported/etdadmin_upload_686240.zip to /tmp/tmp78c6eu7c

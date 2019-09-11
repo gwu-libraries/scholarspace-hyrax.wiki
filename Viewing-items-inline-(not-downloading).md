@@ -1,0 +1,1 @@
+To view an item inline (in the browser), add `disposition=inline` to the URL parameters.  This feature was added in v1.2.4

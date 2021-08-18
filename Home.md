@@ -12,7 +12,7 @@ Welcome to the scholarspace-hyrax wiki!
    - [How to...](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/How-Tos)
    - Troubleshooting
        - [Troubleshooting system issues](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting---System-issues)
-       - [Troubleshooting issues when ingesting items via etd_loader ingest_etd](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting---issues-when-ingesting-items-via-etd_loader---ingest_etd)
+       - [Troubleshooting issues when ingesting items via etd_loader ingest_etd](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting---issues-when-ingesting-items-via-etd_loader-or--ingest_etd)
        - [Troubleshooting app issues](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Troubleshooting-app-issues)
    - [Maintenance](https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Maintenance)
 

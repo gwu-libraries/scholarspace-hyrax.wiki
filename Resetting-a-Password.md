@@ -1,3 +1,8 @@
+UPDATE (16 Dec 2021):  This has been properly fixed in https://github.com/gwu-libraries/scholarspace-hyrax/pull/311 so users should be able to use the `Forgot your password?" link.  If it's not working, make sure that `production.rb` still contains correct mailer setup.
+
+As a fallback, the legacy workaround is still included below:
+
+
 At the rails console (see https://github.com/gwu-libraries/scholarspace-hyrax/wiki/How-Tos), get the user object by the user's email:
 
 ```

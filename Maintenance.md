@@ -2,6 +2,10 @@
 
 ## Application maintenance
 
+### Reindexing to generate landing page thumbnails
+
+```nohup rake gwss:reindex_everything RAILS_ENV=production &```.  This will hopefully be no longer necessary when we implement `sidekiq` (#31 - this is working in development for our other Hyrax app)
+
 ### Application database maintenance
 
 The database includes a `searches` table (which seems to come with Blacklight) that, in our experience, grows large over time (e.g. 32 GB / 94M rows over 3.5 years).   Its contents do not seem to be needed by the application.

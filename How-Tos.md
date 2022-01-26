@@ -14,6 +14,10 @@ Deleting an item leaves a "tombstone" in the Fedora repository which essentially
 
 where you would substitute the item's ID for `a1/a1/a1/a1/a1a1a1a1`, and substitute the username and password.  If successful, there should be no error or other output at the command line.
 
+### How to reindex and generate thumbnails for items that don't have them yet.
+
+```nohup rake gwss:reindex_everything RAILS_ENV=production &```
+
 ### How to delete an item via the rails console
 
 ### How to... 

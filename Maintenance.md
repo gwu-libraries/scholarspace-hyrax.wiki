@@ -4,7 +4,11 @@
 
 ### Reindexing to generate landing page thumbnails
 
-```nohup rake gwss:reindex_everything RAILS_ENV=production &```.  This will hopefully be no longer necessary when we implement `sidekiq` (#31 - this is working in development for our other Hyrax app)
+```nohup rake gwss:reindex_everything RAILS_ENV=production &```
+
+This is run as a background job (thanks to `nohup`) so you can safely exit your session.  In a system with 10,000+ items, it can take several hours.
+
+Manually triggering reindexing will hopefully be no longer necessary when we implement `sidekiq` (#31 - this is working in development for our other Hyrax app)
 
 ### Application database maintenance
 

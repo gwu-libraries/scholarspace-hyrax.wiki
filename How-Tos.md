@@ -18,6 +18,10 @@ where you would substitute the item's ID for `a1/a1/a1/a1/a1a1a1a1`, and substit
 
 ```nohup rake gwss:reindex_everything RAILS_ENV=production &```
 
+### How to generate the sitemap
+
+```nohup rake gwss:sitemap_queue_generate RAILS_ENV=production &```
+
 ### How to delete an item via the rails console
 
 ### How to... 

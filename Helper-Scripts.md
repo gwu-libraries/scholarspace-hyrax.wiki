@@ -1,9 +1,9 @@
-# Migrating values from one metadata field to another
-## Migrating DOI's from the `related_url` to `doi` field
+## Migrating values from one metadata field to another
+### Migrating DOI's from the `related_url` to `doi` field
 ```ruby
-## Need to do this because the related_url_tesim is indexed as a TextField and as such does not support string wildcard queries
+# Need to do this because the related_url_tesim is indexed as a TextField and as such does not support string wildcard queries
 data = ActiveFedora::SolrService.query("related_url_tesim:['' TO *]", rows: 10000)
-### Filter all records with non-null values in related_url_tesim to find those with at least one DOI
+# Filter all records with non-null values in related_url_tesim to find those with at least one DOI
 with_dois = data.select do |record|
         record["related_url_tesim"].any? { |url| url.starts_with? 'https://doi' }
 end

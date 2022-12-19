@@ -2,7 +2,7 @@
 | ----- | ---- |
 | Symptom  | Thumbnails aren't available on landing pages for some items (especially recently uploaded items) |
 | Probable root cause  | Reindexing hasn't been run since those items were ingested |
-| Recommended solution #1 | Check that `sidekiq` is running |
+| Recommended solution #1 | Check that `sidekiq` is running.  See https://github.com/gwu-libraries/scholarspace-hyrax/wiki/Sidekiq |
 | Recommended solution #2 | Run reindexing |
 
 

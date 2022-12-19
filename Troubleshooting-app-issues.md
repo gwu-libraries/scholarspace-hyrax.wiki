@@ -2,7 +2,8 @@
 | ----- | ---- |
 | Symptom  | Thumbnails aren't available on landing pages for some items (especially recently uploaded items) |
 | Probable root cause  | Reindexing hasn't been run since those items were ingested |
-| Recommended solution  | Run reindexing |
+| Recommended solution #1 | Check that `sidekiq` is running |
+| Recommended solution #2 | Run reindexing |
 
 
 | | |

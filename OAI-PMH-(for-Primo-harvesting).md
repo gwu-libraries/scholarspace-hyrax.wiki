@@ -6,3 +6,10 @@
   - Committee Member (attribute of `dc:contributor`)
   - Degree (attribute of `dc:description`)
   - GW Affiliation (attribute of `dc:description`)
+
+#### Triggering the harvest in Primo
+- The Alma import job will run monthly, harvesting anyrecords in the `GwEtd` set added since the last harvest.
+- To trigger the job manually, your Alma account must have Discovery Admin privileges. 
+  - Log into Alma, and from the **Discovery** menu, select **Discovery Import Profiles**. 
+  - From the menu to the right of the `GWSS-ETD` profile, select the **Run** option.
+  - To monitor the job, select **Admin->Monitor Jobs** from the main Alma menu. You should also receive an email report when the job has finished.

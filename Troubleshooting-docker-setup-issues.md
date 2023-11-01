@@ -4,8 +4,3 @@
 | Probable root cause  | Database migrations have not yet been run. |
 | Recommended solution  | Run database migrations (see README) |
 
-## Questions to consider
-
-* Is solr running?  If not, can it be successfully started with `sudo service solr start` on the Fedora/Solr server?
-
-* TBD

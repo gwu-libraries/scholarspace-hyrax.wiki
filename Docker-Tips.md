@@ -62,6 +62,10 @@ The following table summarizes key differences between these approaches.
 
 ### ScholarSpace architecture
 
-#### Production architecture
+#### Production environment
 
 ![Diagram showing ScholarSpace Docker containers and volumes with connections](https://github.com/gwu-libraries/scholarspace-hyrax/blob/master/docs/GWSS%20Docker%20Setup%20(Prod).png)
+
+#### Development environment
+
+![Diagram showing ScholarSpace Docker containers and volumes with connections](https://github.com/gwu-libraries/scholarspace-hyrax/blob/master/docs/GWSS%20Docker%20Setup%20(Dev).png)

@@ -21,8 +21,8 @@
 * As an inexact analogy, I picture the Docker image as a frozen, prepackaged dinner bought at the supermarket, and the Docker container made from the image as the result of heating up the frozen dinner in the microwave.
 * Inexact, because thanks to Docker's clever way of structuring resources (n.b., called "copy-on-write"), the same image can be used to create multiple containers without creating significant overhead on disk. (So maybe it's like a magical frozen dinner that can be eaten any number of times...)
 * The **Dockerfile** is just a recipe for creating an image. Most images are built on top of other images, called layers. In fact, each separate command in a Dockerfile (`COPY`, `ADD`, `RUN`, etc.) creates a new layer. The resulting Docker image is a stack of such layers.
-* When rebuilding an image, only the layers whose contents have changed -- and those layers that come after them in the order of the Dockerfile -- will be recreated. This fact leads to the principle that aspects of the image that are liable to change more frequently should, where possible, be included after those that change less frequently. 
-* For reference, in the ScholarSpace Dockerfile, the most expensive layers (in terms of time to build) are those that install ImageMagick and its dependencies, and those that install the Ruby gems for our application.
+* When rebuilding an image, only the layers whose contents have changed -- and those layers that come after them in the order of the Dockerfile -- will be recreated. This fact leads to the following principle: aspects of the image that are liable to change more frequently should, where possible, be included after those that change less frequently. 
+  - For reference, in the ScholarSpace Dockerfile, the most expensive layers (in terms of time to build) are those that install ImageMagick and its dependencies, and those that install the Ruby gems for our application.
 * The last command in a Dockerfile is typically `CMD` or `ENTRYPOINT`. The actions performed here -- usually in a separate script for convenience -- technically do not affect the image; rather they are run inside the container as it starts up. (These can be superseded by commands included in a `docker run` command or in a `docker-compose.yml` file.) The logic in such scripts can be used to customize a container's runtime environment, depending on certain conditions.
    - For instance, the same Dockerfile/image is used to create both the Hyrax `app-server` container and the `sidekiq` container, but whereas the former is started with commands that launch Nginx/Passenger, the latter is started with a command that launches Sidekiq. Otherwise, the containers are identical.
 
@@ -48,3 +48,14 @@ The following table summarizes key differences between these approaches.
 
 * The relationship between volumes and images is a little counterintuitive. Specifically, changes made to an image (e.g., when the image is rebuilt) will not automatically populate to the Docker volume. When changing an image whose containers use a Docker volume, it's necessary to delete the Docker volume (`docker volume rm [VOLUME-NAME]`) as well as deleting the image (`docker image rm [IMAGE-NAME]`) before rebuilding. 
 * As the foregoing demonstrates, it is alarmingly easy to delete a Docker volume. Care is warranted when dealing with volumes that persist important data (e.g., database files). 
+
+#### Networking
+
+* Like storage, Docker offers two ways of managing network access (communication via ports, etc.) 
+* In port mapping, ports within the container will be mapped onto ports outside the container. 
+  - **Example**: In our application, the Fedora Jetty server runs on port `8080` inside its container. This port is mapped to `8984` outside the container, so that from the host, doing `curl localhost:8984` connects you to the Fedora server. 
+  - Likewise, the Hyrax `app-server` container maps `443` to the same port outside the container, allowing HTTPS requests to be routed to the Nginx instance running inside that container. 
+* Using a Docker **network driver**, we let Docker manage connections between containers. 
+  - Our `docker-compose.yml` file defines a couple of networks: `hyrax` and `fedora`. 
+  - Each container connects to one or both networks.
+  - Each container that receives connections from others has its own hostname. For example, the Solr container is attached to the `hyrax` network with the hostname `solr-hyrax`. This allows the `app-server` and `sidekiq` containers to reach the Solr server at an address like `http://solr-hyrax:8983`. (Comparable to `http://localhost:8983` on a non-Dockerized setup.)

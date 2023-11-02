@@ -59,3 +59,9 @@ The following table summarizes key differences between these approaches.
   - Our `docker-compose.yml` file defines a couple of networks: `hyrax` and `fedora`. 
   - Each container connects to one or both networks.
   - Each container that receives connections from others has its own hostname. For example, the Solr container is attached to the `hyrax` network with the hostname `solr-hyrax`. This allows the `app-server` and `sidekiq` containers to reach the Solr server at an address like `http://solr-hyrax:8983`. (Comparable to `http://localhost:8983` on a non-Dockerized setup.)
+
+### ScholarSpace architecture
+
+#### Production architecture
+
+![Diagram showing ScholarSpace Docker containers and volumes with connections](https://github.com/gwu-libraries/scholarspace-hyrax/blob/master/docs/GWSS%20Docker%20Setup%20(Prod).png)

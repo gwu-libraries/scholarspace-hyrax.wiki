@@ -1,4 +1,4 @@
-# Tips for working with Docker images and containers
+Tips for working with Docker images and containers
 
 ## Docker architecture
 

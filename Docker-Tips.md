@@ -91,3 +91,24 @@ The following table summarizes key differences between these approaches.
 * At the bottom of the `docker-compose.yml` file, we also define Docker **volumes** (by simply naming them) and Docker **networks**. (Configuration for the latter is, for our app, fairly boilerplate). 
 * At the command line, `docker compose up -d` starts all the containers as background processes. `docker compose down` gracefully shuts down all containers and deletes them (equivalent to `docker stop [CONTAINER-NAME]` and `docker rm [CONTAINER-NAME]`). Note that unlike the equivalent Docker CLI commands, `docker compose` must be run in the directory that houses the `docker-compose.yml` file. 
 
+## Docker commands
+
+The following is a non-exhaustive list of commands useful for interacting with ScholarSpace containers, images, and volumes.
+
+| Task | Command | Notes |
+| -- | -- | -- |
+| List running containers | `docker ps` | |
+| List running & stopped containers | `docker ps -a` | |
+| Show the logs from a container | `docker logs [CONTAINER-NAME]` | |
+| Follow the logs from a container | `docker logs [CONTAINER-NAME] -f` | |
+| Skip to the last 100 lines of a container's logs | `docker logs --tail 100 [CONTAINER-NAME]` | |
+| Search a container's logs | `docker logs [CONTAINER-NAME] 2>&1 \| grep "[SEARCH-STRING]"` | |
+| Stop a container | `docker stop [CONTAINER-NAME]` | |
+| Restart a container | `docker start [CONTAINER-NAME]` | |
+| Delete a stopped container | `docker rm [CONTAINER-NAME]` | |
+| Recreate containers after deleting | `docker compose up -d` | Recreates any deleted containers |
+| Show all images | `docker image ls` | |
+| Delete an image | `docker image rm [IMAGE-NAME]` | Deleting a container and then its image will force the image to be rebuilt/redownloaded |
+| Show all Docker volumes | `docker volume ls` | | 
+| Delete a Docker volume | `docker volume rm [VOLUME-NAME]` | **Use carefully!** This will irrevocable delete all volume contents, leading to permanent data loss. |
+ 

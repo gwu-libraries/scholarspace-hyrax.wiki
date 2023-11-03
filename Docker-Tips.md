@@ -107,8 +107,13 @@ The following is a non-exhaustive list of commands useful for interacting with S
 | Restart a container | `docker start [CONTAINER-NAME]` | |
 | Delete a stopped container | `docker rm [CONTAINER-NAME]` | |
 | Recreate containers after deleting | `docker compose up -d` | Recreates any deleted containers |
+| Open a Bash shell in a container (non-Hyrax) | `docker exec -it [CONTAINER-NAME] /bin/bash` | | 
+| Open a Bash shell in a Hyrax container | `docker exec -it --user scholarspace [CONTAINER-NAME] bash -l` | The slightly different syntax is due to the nature of the underlying image. |
+| Run a command in a Hyrax container (e.g., a Rake task) | `docker exec -it --user scholarspace [CONTAINER-NAME] bash -lc "[COMMAND]"` | | 
 | Show all images | `docker image ls` | |
 | Delete an image | `docker image rm [IMAGE-NAME]` | Deleting a container and then its image will force the image to be rebuilt/redownloaded |
 | Show all Docker volumes | `docker volume ls` | | 
 | Delete a Docker volume | `docker volume rm [VOLUME-NAME]` | **Use carefully!** This will irrevocable delete all volume contents, leading to permanent data loss. |
+
+
  

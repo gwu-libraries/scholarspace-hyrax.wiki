@@ -69,3 +69,25 @@ The following table summarizes key differences between these approaches.
 #### Development environment
 
 ![Diagram showing ScholarSpace Docker containers and volumes with connections](https://github.com/gwu-libraries/scholarspace-hyrax/blob/master/docs/GWSS%20Docker%20Setup%20(Dev).png)
+
+### Docker Compose
+
+* A `docker-compose.yml` file is a set of instructions for launching one or more Docker containers. 
+* Containers may be built locally (useful for dev environments) or created from hosted images (best for production). 
+  - To use a hosted image, we use the `image` directive: `image: postgres:9.5.25-alpine`
+  - To build locally, we use a `build` directive in conjunction with the `image` directive. The directive below builds an image from the local context and names it `scholarspace-app`.
+    ```
+     image: scholarspace-app
+     build: 
+      context: .
+    ```
+* The **build context** is the directory relative to which the Dockerfile's `COPY` or `ADD` instructions are carried out. Usually, this context will be `.`, referring to the root directory of the repository. 
+* Other Docker Compose directives used in running our application include the following:
+  - `volumes`: associates bind-mounts and/or Docker volumes with a given container
+  - `networks`: associates Docker networks with a given container
+  - `ports`: assigns port mapping (used for connecting to the container from the outside, i.e., from the host machine)
+  - `environment`: enumerates environment variables (from a `.env` file in the same directory as `docker-compose.yml`) that will be passed into the container. Alternately, the `env_file` directive can be used to pass in the complete contents of a `.env` file. 
+  - `command`: starts a container with a particular command (if this is different from the `CMD` or `ENTRYPOINT` commands in the Dockerfile/image). 
+* At the bottom of the `docker-compose.yml` file, we also define Docker **volumes** (by simply naming them) and Docker **networks**. (Configuration for the latter is, for our app, fairly boilerplate). 
+* At the command line, `docker compose up -d` starts all the containers as background processes. `docker compose down` gracefully shuts down all containers and deletes them (equivalent to `docker stop [CONTAINER-NAME]` and `docker rm [CONTAINER-NAME]`). Note that unlike the equivalent Docker CLI commands, `docker compose` must be run in the directory that houses the `docker-compose.yml` file. 
+

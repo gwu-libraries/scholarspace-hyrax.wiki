@@ -92,3 +92,16 @@ ids.each do |id|
 	work.save
 end
 ```
+
+## Getting a database extract of users
+In the `scholarspace-hyrax-app-server` container, open the Rails console (using `RAILS_ENV=production rails c`) and run the following code:
+```
+CSV.open("./all_users_#{Time.now.to_s.gsub(' ', '_')}.csv", "wb") do |csv|
+  csv << User.attribute_names
+  User.find_each do |user|
+    csv << user.attributes.values
+  end
+end
+```
+This will place a file called `all_users_{current timestamp}.csv` in the `/opt/scholarspace/scholarspace-hyrax` directory of the container. Exit the container and use this command to copy it out of the container volume:
+`docker cp scholarspace-hyrax-app-server-1:/opt/scholarspace/scholarspace-hyrax/all_users_{current timestamp}.csv ./`. 

@@ -21,7 +21,11 @@ In the release notes landing page for the draft release note, edit associate the
 
 This kicks off the `Create and publish a Docker image` Github action.   The run should have the name of the tag, e.g. `2.1.0`.  This should run fairly quickly.
 
-Confirm that Recent tagged image versions at https://github.com/gwu-libraries/scholarspace-hyrax/pkgs/container/scholarspace-app shows the new image.
+Confirm that Recent tagged image versions at https://github.com/gwu-libraries/scholarspace-hyrax/pkgs/container/scholarspace-app shows the new image.  Copy the path to the image, e.g. `ghcr.io/gwu-libraries/scholarspace-app:2.1.0`
+
+## Edit `docker-compose.yml`
+
+Update the app image path in `docker-compose.yml`.
 
 
 

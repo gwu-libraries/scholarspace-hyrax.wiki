@@ -39,6 +39,27 @@ Compare changes in `example.env` as needed.
 
 `git pull origin master` (this assumes that the last commit to `master` is the commit that was tagged for this release)
 
+## Bounce server
+
+`docker compose down`
+
+`docker image ls`
+
+`docker image rm <scholarspace-app image id>`
+
+`docker image rm <scholarspace-hyrax-solr image id>`
+
+`docker volume ls`
+
+Remove app-hyrax volume
+
+`docker volume rm scholarspace_app-hyrax`
+
+Rebuild and bring up docker containers
+
+`docker compose -f docker-compose-prod.yml up -d`
+
+
 
 
 

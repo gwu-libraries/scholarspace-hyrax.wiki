@@ -75,7 +75,7 @@ Watch logs
 
 `RAILS_ENV=production rake db:migrate`
 
-## (As needed) Apply content block changes
+## Apply content block changes
 
 `RAILS_ENV=production rake gwss:apply_content_block_changes`
 

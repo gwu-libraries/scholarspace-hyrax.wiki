@@ -25,7 +25,18 @@ Confirm that Recent tagged image versions at https://github.com/gwu-libraries/sc
 
 ## Edit `docker-compose.yml`
 
-Update the app image path in `docker-compose.yml`.
+Update the app docker image tags in `docker-compose.yml`.
+
+Compare and make changes in `docker-compose.yml` as needed.
+
+## Edit `.env`
+
+Compare changes in `example.env` as needed.
+
+## Update code from GitHub
+
+`git checkout master`
+`git pull origin master` (this assumes that the last commit to `master` is the commit that was tagged for this release)
 
 
 

@@ -39,7 +39,7 @@ Compare changes in `example.env` as needed.
 
 `git pull origin master` (this assumes that the last commit to `master` is the commit that was tagged for this release)
 
-## Bounce server
+## Rebuild app docker images and bounce docker
 
 `docker compose down`
 
@@ -51,7 +51,7 @@ Compare changes in `example.env` as needed.
 
 `docker volume ls`
 
-Remove app-hyrax volume
+Remove `app-hyrax` volume
 
 `docker volume rm scholarspace_app-hyrax`
 
@@ -59,7 +59,28 @@ Rebuild and bring up docker containers
 
 `docker compose -f docker-compose-prod.yml up -d`
 
+Watch logs
 
+`docker compose logs -f`
 
+## Precompile assets
+
+`docker exec -it --user scholarspace scholarspace-hyrax-app-server bash -l`
+
+`RAILS_ENV=production rake assets:precompile`
+
+## Run database migrations
+
+(while in the container)
+
+`RAILS_ENV=production rake db:migrate`
+
+## (As needed) Apply content block changes
+
+`RAILS_ENV=production rake gwss:apply_content_block_changes`
+
+## Confirm site
+
+Browse to https://scholarspace.library.gwu.edu
 
 

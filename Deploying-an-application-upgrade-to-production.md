@@ -36,6 +36,7 @@ Compare changes in `example.env` as needed.
 ## Update code from GitHub
 
 `git checkout master`
+
 `git pull origin master` (this assumes that the last commit to `master` is the commit that was tagged for this release)
 
 

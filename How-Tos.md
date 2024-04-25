@@ -22,6 +22,12 @@ where you would substitute the item's ID for `a1/a1/a1/a1/a1a1a1a1`, and substit
 
 ```nohup rake gwss:sitemap_queue_generate RAILS_ENV=production &```
 
+### How to find the work parent of a given fileset (Rails console)
+
+```ActiveFedora::SolrService.query("file_set_ids_ssim:(#{file_set_id})").first```
+
+where `file_set_id` is the ID of a `FileSet` object.
+
 ### How to delete an item via the rails console
 
 ### How to... 

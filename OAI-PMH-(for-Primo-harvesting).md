@@ -33,4 +33,4 @@
 | `gw_affiliations` | `<description primo_field="gw_affiliation">` | `discovery.local46` |
 | `degree` | `<description primo_field="degree">` | `discovery.local47` |
 
-Note that the fields listed above are mapped to the `<metadata>` elements in the OAI Dublin Core document. The `<header><identifier>` field in the Dublin Core document is derived from the unique Hyrax work identifier, which is not the same as the `identifier` field in the Hyrax metadata. This _work_ identifier populates the `dc.identifier` field in the Primo mapping.
+Note that the Hyrax fields listed above are mapped to the `<metadata>` elements in the OAI Dublin Core document. The `<header><identifier>` field in the Dublin Core document is derived from the unique Hyrax work identifier, which is not the same as the `identifier` field in the Hyrax metadata for a given work. This _work_ identifier populates the `dc.identifier` field in the Primo mapping.

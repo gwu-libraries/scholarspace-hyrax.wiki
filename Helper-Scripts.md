@@ -1,3 +1,21 @@
+## Running Solr queries in the console (with pagination)
+
+There's no doubt multiple ways of doing this, but the most straightforward I have found is to use the underlying [RSolr](https://github.com/rsolr/rsolr) connection to construct the query. 
+
+As an example, the following code will query for all documents that have any value in the `license_tesim` field and paginate through the results, 100 at a time, returning just the document id and the value in the `license_tesim` field:
+
+```ruby
+# Get first page of results
+docs = ActiveFedora::SolrService.instance.conn.paginate(1, 100, 'select', :params => {:q => "license_tesim:['' TO *]", fl:'id,license_tesim'}).dig('response', 'docs')
+rows = 2
+# Starting with the second page, paginate until we get no more
+while (next_page =  ActiveFedora::SolrService.instance.conn.paginate(rows, 10, 'select', :params => {:q => "license_tesim:['' TO *]", fl:'id,license_tesim'}).dig('response', 'docs')) != []
+     docs += next_page
+     rows += 1
+end
+```
+
+
 ## Merging GA views with work metadata
 
 Keeping this a script to be run in the console in case we pursue GA integration later. If not, this could become a rake task.

@@ -1,6 +1,6 @@
 ## Running Solr queries in the console (with pagination)
 
-There's no doubt multiple ways of doing this, but the most straightforward I have found is to use the underlying [RSolr](https://github.com/rsolr/rsolr) connection to construct the query. 
+There are no doubt multiple ways of doing this, but the most straightforward I have found is to use the underlying [RSolr](https://github.com/rsolr/rsolr) connection to construct the query. 
 
 As an example, the following code will query for all documents that have any value in the `license_tesim` field and paginate through the results, 100 at a time, returning just the document id and the value in the `license_tesim` field:
 

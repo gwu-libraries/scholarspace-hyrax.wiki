@@ -122,7 +122,7 @@ with_old_keyword = data.select do |d|
 end
 ids = with_old_keyword.map { |r| r.id }
 ids.each do |id|
-  work = GwWork(id)
+  work = GwWork.find(id)
   # Note that we cannot add a value directly to the ActiveFedora field; it will not persist
   # Instead, we have to replace the entire field with a new array
   keywords = work.keyword.map { |keyword| keyword }

@@ -126,7 +126,7 @@ ids.each do |id|
   # Note that we cannot add a value directly to the ActiveFedora field; it will not persist
   # Instead, we have to replace the entire field with a new array
   keywords = work.keyword.map { |keyword| keyword }
-  keywords << "The Eckles Prize for First Year Research Excellence"
+  keywords << new_keyword
   work.keyword = keywords
   work.save
 end

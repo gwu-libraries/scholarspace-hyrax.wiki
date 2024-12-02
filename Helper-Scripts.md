@@ -111,6 +111,27 @@ ids.each do |id|
 end
 ```
 
+### Adding a keyword (or adding to another array field)
+```ruby
+# In this example, we add a variant of a keyword to all works having a given keyword
+data = ActiveFedora::SolrService.query("keyword_tesim:Eckles", rows: 10000)
+old_keyword = "The Eckles Prize for Freshman Research Excellence"
+new_keyword = "The Eckles Prize for First Year Research Excellence"
+with_old_keyword = data.select do |d| 
+  d["keyword_tesim"].any? { |k| k == old_keyword }
+end
+ids = with_old_keyword.map { |r| r.id }
+ids.each do |id|
+  work = GwWork(id)
+  # Note that we cannot add a value directly to the ActiveFedora field; it will not persist
+  # Instead, we have to replace the entire field with a new array
+  keywords = work.keyword.map { |keyword| keyword }
+  keywords << "The Eckles Prize for First Year Research Excellence"
+  work.keyword = keywords
+  work.save
+end
+```
+
 ## Getting a database extract of users
 In the `scholarspace-hyrax-app-server` container, open the Rails console (using `RAILS_ENV=production rails c`) and run the following code:
 ```

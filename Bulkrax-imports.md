@@ -1,12 +1,26 @@
 ## Importing ETDs from ProQuest
 
+
 TODO:  Adapt instructions from https://github.com/gwu-libraries/scholarspace-hyrax/pull/555
 
-### Set up ProQuest S3 bucket mount
+### Prerequisites
+
+`.env` values are populated for:  
+- `AWS_ACCESS_KEY_ID`  
+- `AWS_SECRET_ACCESS_KEY`  
+- `AWS_REGION`  
+- `AWS_PROQUEST_ETD_BUCKET_NAME`
+
+### Download new (and only new) ETDs from S3
+
+1. Make sure that `/opt/scholarspace/scholarspace-ingest/etd_zips` is empty.  If this directory is not empty, remove all files from it
+
+2. Run the `gwss:download_new_pq_zips` task, which requires a destination path argument.  For example:
+`bundle exec rails gwss:download_new_pq_zips['/opt/scholarspace/scholarspace-ingest/etd_zips']`
 
 ### Create Bulkrax manifest
 
-Run the `ingest_bulkrax_prep` rake task either inside the container or from the outside using `docker exec`. The task requires an argument, which is the path to the directory containing the ProQuest zips you wish to include in the ingest. For example, `bundle exec rails gwss:ingest_pq_etds['/opt/scholarspace/scholarspace-ingest/etd-zips']` if etds are in `/opt/scholarspace/scholarspace-ingest/etd-zips`.
+Run the `ingest_pq_etds` rake task either inside the container or from the outside using `docker exec`. The task requires an argument, which is the path to the directory containing the ProQuest zips you wish to include in the ingest. For example, `bundle exec rails gwss:ingest_pq_etds['/opt/scholarspace/scholarspace-ingest/etd-zips']` if etds are in `/opt/scholarspace/scholarspace-ingest/etd-zips`.
 
 The Bulkrax manifest will be written in a `bulkrax_zips` directory, inside the directory corresponding to the value of the `TEMP_FILE_BASE` environment variable (typically set in `.env`).  The manifest contains:  
 - a `metadata.csv` Bulkrax-compliant manifest file
@@ -32,10 +46,18 @@ Then proceed and click Create and Import.
 
 *If you wish to re-run the task to generate the bulkrax-ready metadata and files, then you'll need to first clear out the results of the previous run:  `rm -r {TEMP_FILE_BASE}/bulkrax_zip`
 
+### Clean up
 
-## Importing works in general
+1. Remove all files downloaded to `/opt/scholarspace/scholarspace-ingest/etd_zips` (so that they won't be re-loaded next time).
 
-TODO
+2. Remove the Bulkrax metadata.csv and `files` directory:  `rm -r {TEMP_FILE_BASE}/bulkrax_zip`
+
+## Importing other works using Bulkrax
+
+You will need to create a zip file containing:
+
+- `metadata.csv` (TODO: provide example `metadata.csv`)
+- a `files` directory containing attachments referenced in `metadata.csv`
 
 ## Troubleshooting FAQ
 

@@ -53,7 +53,7 @@ Then proceed and click Create and Import.
 
 You will need to create a zip file containing:
 
-- `metadata.csv` (TODO: provide example `metadata.csv`)
+- `metadata.csv` (TODO: provide example `metadata.csv`).  Column names should be: "model", "title", "creator", "contributor", "language", "description", "keyword", "degree", "resource_type", "advisor", "gw_affiliation", "date_created", "committee_member", "rights_statement", "license", "proquest_zipfile", "bulkrax_identifier", "file", "parents", "visibility", "visibility_during_embargo", "visibility_after_embargo", "embargo_release_date"
 - a `files` directory containing attachments referenced in `metadata.csv`
 
 ## Troubleshooting FAQ

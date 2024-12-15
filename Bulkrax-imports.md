@@ -1,8 +1,5 @@
 ## Importing ETDs from ProQuest
 
-
-TODO:  Adapt instructions from https://github.com/gwu-libraries/scholarspace-hyrax/pull/555
-
 ### Prerequisites
 
 `.env` values are populated for:  

@@ -9,7 +9,7 @@ Update this property:
 
 Create the tag
 
-`tag -a 2.1.0 -m '2.1.0'`
+`git tag -a 2.1.0 -m '2.1.0'`
 
 Push the new tag to GitHub
 

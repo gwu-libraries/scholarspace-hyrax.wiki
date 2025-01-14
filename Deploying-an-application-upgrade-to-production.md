@@ -69,6 +69,8 @@ Watch logs
 
 `RAILS_ENV=production rake assets:precompile`
 
+(If assets still do not show, consider `docker compose down` then `docker compose up -d`)
+
 ## Run database migrations
 
 (while in the container)

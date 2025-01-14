@@ -17,7 +17,7 @@ Push the new tag to GitHub
 
 ## Create the release and create the docker image.
 
-In the release notes landing page for the draft release note, edit associate the release notes, associate with a tag, and click Publish Release.
+In the release notes landing page for the draft release note, edit the release notes, associate with a tag, and click Publish Release.
 
 This kicks off the `Create and publish a Docker image` Github action.   The run should have the name of the tag, e.g. `2.1.0`.  This should run fairly quickly.
 

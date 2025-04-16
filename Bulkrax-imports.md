@@ -20,7 +20,7 @@
 
 Run the `ingest_pq_etds` rake task either inside the container or from the outside using `docker exec`. The task requires an argument, which is the path to the directory containing the ProQuest zips you wish to include in the ingest. For example:
 
-**`RAILS_ENV=production bundle exec rails gwss:ingest_pq_etds['/opt/scholarspace/scholarspace-ingest/etd_zips']` if etds are in `/opt/scholarspace/scholarspace-ingest/etd_zips`**
+**`RAILS_ENV=production bundle exec rails gwss:ingest_pq_etds['/opt/scholarspace/scholarspace-ingest/etd_zips']`** if etds are in `/opt/scholarspace/scholarspace-ingest/etd_zips`
 
 The Bulkrax manifest will be written in a `bulkrax_zips` directory, inside the directory corresponding to the value of the `TEMP_FILE_BASE` environment variable (typically set in `.env`).  The manifest contains:  
 - a `metadata.csv` Bulkrax-compliant manifest file

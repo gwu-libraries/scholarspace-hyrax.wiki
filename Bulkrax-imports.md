@@ -59,6 +59,20 @@ You will need to create a zip file containing:
 - `metadata.csv` (TODO: provide example `metadata.csv`).  Column names should be: "model", "title", "creator", "contributor", "language", "description", "keyword", "degree", "resource_type", "advisor", "gw_affiliation", "date_created", "committee_member", "rights_statement", "license", "proquest_zipfile", "bulkrax_identifier", "file", "parents", "visibility", "visibility_during_embargo", "visibility_after_embargo", "embargo_release_date"
 - a `files` directory containing attachments referenced in `metadata.csv`
 
+## Quality Control
+
+Through the web interface, scan the newly loaded ETDs for any **ETDs that seem to be "old"**, i.e. prior to the year of the items in this batch; such ETDs should be checked to see if they are duplicates of previously loaded items (you can do this by clicking on the author's name).  In that situation, I recommend the following:
+- copy the "ProQuest Zipfile" metadata value from the newly-loaded work (by editing the work's metadata).  It should look like `etdadmin_upload_12345.zip`.
+- paste this value into the metadata of the originally-loaded copy.  This will ensure that our scripts won't try to reload this ETD again.
+- delete the newly-loaded copy.
+
+**Scan for items with no thumbnail image**.  Reasons this might occur:
+- Occasionally, we are not able to successfully generate a thumbnail from a PDF.
+- Check to see if the item has multiple attachments.  Currently we haven't yet figured out how to ensure that the thumbnail on the work is the one from the ETD PDF.  This can be fixed by editing the work metadata, and selecting the ETD PDF for the `Thumbnail` value (and the `Representative Media` value, although I'm not sure what this does).   
+
+Sometimes you may notice an **ETD's thumbnail that doesn't look like a dissertation/thesis cover page** - for example, it looks like a spreadsheet, etc.  Very often this is because an attachment other than the main PDF is being used for the thumbnail -- this can be resolved as above, by editing the work's `Thumbnail` metadata value.
+
+
 ## Troubleshooting FAQ
 
 Q: When I create an importer, the administrative set that I wish to import to isn't showing up in the dropdown list.

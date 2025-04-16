@@ -61,7 +61,7 @@ You will need to create a zip file containing:
 
 ## Quality Control
 
-Through the web interface, scan the newly loaded ETDs for any **ETDs that seem to be "old"**, i.e. prior to the year of the items in this batch; such ETDs should be checked to see if they are duplicates of previously loaded items (you can do this by clicking on the author's name).  In that situation, I recommend the following:
+Through the web interface, scan the newly loaded ETDs for any **ETDs that seem to be "old"**, i.e. prior to the year of the items in this batch; such ETDs should be checked to see if they are duplicates of previously loaded items (you can do this by clicking on the author's name).  Often this is because an updated version of the PDF had to be manually loaded (for example, with redactions) and the file name doesn't match the usual pattern.  **For this reason, it is important to keep the originally-loaded ETD and not the newly-loaded copy.** To handle this situation, I recommend the following:
 - copy the "ProQuest Zipfile" metadata value from the newly-loaded work (by editing the work's metadata).  It should look like `etdadmin_upload_12345.zip`.
 - paste this value into the metadata of the originally-loaded copy.  This will ensure that our scripts won't try to reload this ETD again.
 - delete the newly-loaded copy.

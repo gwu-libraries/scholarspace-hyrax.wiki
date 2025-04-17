@@ -1,3 +1,5 @@
+# DEPRECATED
+
 ## General tip:
 - If the stack trace from `etd_loader` doesn't provide as much information as you'd like, you can try scraping the `rake` command from the console - look for `Command is:`.
 

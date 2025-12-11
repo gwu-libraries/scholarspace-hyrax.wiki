@@ -16,7 +16,7 @@
 
 **`RAILS_ENV=production bundle exec rails gwss:download_new_pq_zips['/opt/scholarspace/scholarspace-ingest/etd_zips']`**
 
-### Create Bulkrax manifest
+### Create Bulkrax manifest from the ProQuest ETD zips
 
 Run the `ingest_pq_etds` rake task either inside the container or from the outside using `docker exec`. The task requires an argument, which is the path to the directory containing the ProQuest zips you wish to include in the ingest. For example:
 

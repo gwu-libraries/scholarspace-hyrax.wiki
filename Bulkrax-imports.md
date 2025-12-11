@@ -8,7 +8,7 @@
 - `AWS_REGION`  
 - `AWS_PROQUEST_ETD_BUCKET_NAME`
 
-### Download new (and only new) ETDs from S3
+### Download new (and only new) ProQuest ETD zips from S3
 
 1. Make sure that `/opt/scholarspace/scholarspace-ingest/etd_zips` is empty.  If this directory is not empty, remove all files from it
 
